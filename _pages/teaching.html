@@ -43,7 +43,7 @@ author_profile: true
   {% endif %}
   <div class="pub-item">
     <div class="pub-meta">
-      <p class="pub-title"><a href="{% if link_url != "" %}{{ link_url }}{% else %}{{ post.url | relative_url }}{% endif %}" target="_blank" rel="noopener">{{ post.title }}</a></p>
+      <p class="pub-title">{% if link_url != "" %}<a href="{{ link_url }}" target="_blank" rel="noopener">{{ post.title }}</a>{% else %}{{ post.title }}{% endif %}</p>
       <p class="pub-line">
         {% if post.venue %}<span class="pub-venue">{{ post.venue }}</span>{% endif %}
         <span class="pub-sep">&middot;</span><span class="pub-venue">{{ semester }}</span>
