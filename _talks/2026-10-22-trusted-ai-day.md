@@ -1,5 +1,6 @@
 ---
-title: "Three Years of Trusted AI Research"
+title: "Talk"
+talk_title: "Three Years of Trusted AI Research"
 collection: talks
 type: "Talk"
 permalink: /talks/2026-10-22-trusted-ai-day

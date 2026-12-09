@@ -12,6 +12,7 @@ author_profile: true
   .pub-title{font-weight:600;margin:0;font-size:0.95em}
   .pub-title a{text-decoration:none}
   .pub-line{margin:0;line-height:1.4}
+  .pub-talktitle{font-style:italic;font-size:0.9em}
   .pub-venue{opacity:.7;font-size:0.82em;margin:0}
   .pub-sep{opacity:.5;margin:0 4px}
   .pub-year{margin-top:16px;font-weight:700;font-size:1.05em;border-bottom:1px solid var(--global-border-color);padding-bottom:2px}
@@ -42,11 +43,12 @@ author_profile: true
   <div class="pub-item">
     <div class="pub-meta">
       <p class="pub-title">{% if link_url != "" %}<a href="{{ link_url }}" target="_blank" rel="noopener">{{ post.title }}</a>{% else %}{{ post.title }}{% endif %}</p>
+      {% if post.talk_title %}<p class="pub-line pub-talktitle">{{ post.talk_title }}</p>{% endif %}
       <p class="pub-line">
         {% if post.venue %}<span class="pub-venue">{{ post.venue }}</span>{% endif %}
         {% if post.location %}<span class="pub-sep">&middot;</span><span class="pub-venue">{{ post.location }}</span>{% endif %}
         {% if post.date %}<span class="pub-sep">&middot;</span><span class="pub-venue">{{ post.date | date: '%B %Y' }}</span>{% endif %}
-        {% if post.type %}<span class="badge">{{ post.type }}</span>{% endif %}
+        {% if post.type and post.type != post.title %}<span class="badge">{{ post.type }}</span>{% endif %}
       </p>
     </div>
   </div>

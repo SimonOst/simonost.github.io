@@ -37,6 +37,7 @@ News 📰
 ======
 
 <table class="news-table">
+<tr><td>December 2026</td><td><span class="news-badge talk">Talk</span></td><td>Invited talk "Is Multilinguality Hiding in Plain Sight? Neuron Steering for Low-Resource Languages" at the <a href="https://talks.cam.ac.uk/talk/index/272979/">Language Technology Lab Seminars</a>, University of Cambridge</td></tr>
 <tr><td>November 2026</td><td><span class="news-badge talk">Talk</span></td><td>Keynote with Alexander Löser at the <a href="https://language-data-space.ec.europa.eu/lds-country-workshop-germany-2026-11-24_en">LDS Country Workshop Germany</a>, Berlin</td></tr>
 <tr><td>November 2026</td><td><span class="news-badge accept">Accept</span></td><td>EACL 2027: 2 papers accepted (Findings) on language-specific reasoning in LLMs and language-culture conflation in cultural NLP datasets 🌍🧠</td></tr>
 <tr><td>October 2026</td><td><span class="news-badge talk">Talk</span></td><td>Talk on three years of Trusted AI research at the <a href="https://www.certain-trust.eu/events/3rd-trusted-ai-day-from-trust-to-impact-updated-version/">3rd Trusted AI Day</a> (CERTAIN) at DFKI Saarbrücken</td></tr>
