@@ -20,6 +20,11 @@ var addressPoints = [
     8.694724
   ],
   [
+    "Invited Talk<br />Language Technology Lab (LTL) Seminars, University of Cambridge; Cambridge, UK",
+    52.1975846,
+    0.1391537
+  ],
+  [
     "Keynote Talk<br />TaCoS 2024 (Tagung der Computerlinguistik-Studierenden), Saarland University; Saarbr\u00fccken, Germany",
     49.234362,
     6.996379
@@ -35,12 +40,12 @@ var addressPoints = [
     59.9823317
   ],
   [
-    "K\u00fcnstliche Intelligenz im Fokus<br />VHS Saarbr\u00fccken; Saarbr\u00fccken, Germany",
+    "Invited Lecture<br />VHS Saarbr\u00fccken; Saarbr\u00fccken, Germany",
     49.234362,
     6.996379
   ],
   [
-    "Three Years of Trusted AI Research<br />3rd Trusted AI Day: From Trust to Impact (CERTAIN); Saarbr\u00fccken, Germany",
+    "Talk<br />3rd Trusted AI Day: From Trust to Impact (CERTAIN); Saarbr\u00fccken, Germany",
     49.234362,
     6.996379
   ],
@@ -48,6 +53,11 @@ var addressPoints = [
     "Invited Talk<br />TUM Campus Heilbronn; Heilbronn, Germany",
     49.142291,
     9.218655
+  ],
+  [
+    "Invited Talk<br />2nd OSFM Workshop (Open Source Sovereign Foundation Models), AI Village; H\u00fcrth, Germany",
+    50.8807379,
+    6.876568
   ],
   [
     "Invited Talk<br />NEC Laboratories Europe; Virtual",
